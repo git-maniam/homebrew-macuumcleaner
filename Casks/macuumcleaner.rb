@@ -7,7 +7,7 @@ cask "macuumcleaner" do
   desc "Open-source Mac maintenance: cleanup, uninstaller, duplicates, disk map"
   homepage "https://github.com/git-maniam/MacuumCleaner"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "MacuumCleaner.app"
 
